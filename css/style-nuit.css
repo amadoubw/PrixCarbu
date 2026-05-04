@@ -1,0 +1,114 @@
+body {
+    background-color: #1a1a2e !important;
+    color: #ffffff !important;
+}
+
+header {
+    background-color: #16213e !important;
+    border-bottom: 2px solid #0f3460 !important;
+}
+
+
+.accueil-container,
+.sitemap-container,
+.carbu-section,
+.stats-container,
+.api-section,
+.feature-card {
+    background-color: #16213e !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5) !important;
+    border: 1px solid #0f3460;
+}
+
+
+h1, h2, h3, .carbu-h1 {
+    color: #4da8da !important;
+}
+
+a {
+    color: #4da8da !important;
+}
+
+
+.info-box {
+    background-color: #2a2a2a !important;
+    border-left: 5px solid #d35400 !important;
+    color: #ffffff !important;
+}
+
+.info-box strong {
+    color: #f39c12 !important;
+}
+
+
+p, li, td, span, .intro-text p, .accueil-container p {
+    color: #f0f0f0 !important;
+    line-height: 1.6;
+}
+
+
+input, select, textarea {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+    border: 1px solid #4da8da !important;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #f39c12 !important;
+    box-shadow: 0 0 5px rgba(243, 156, 18, 0.5);
+}
+
+
+table {
+    background-color: #16213e !important;
+    color: #ffffff !important;
+    border-color: #0f3460 !important;
+}
+
+th {
+    background-color: #0f3460 !important;
+    color: #4da8da !important;
+}
+
+td {
+    border-bottom: 1px solid #2a2a2a !important;
+}
+
+tr:nth-child(even) {
+    background-color: #1a1a2e !important;
+}
+
+tr:hover {
+    background-color: #2a2a2a !important;
+}
+
+
+.site-footer {
+    background-color: #111827 !important;
+    border-top: 4px solid #0f3460 !important;
+    color: #e0e0e0 !important;
+}
+
+.visitor-counter {
+    background-color: #1f2937 !important;
+    border-color: #374151 !important;
+}
+
+
+.geo-box {
+    background-color: #2a2a2a !important;
+    border-left: 5px solid #27ae60 !important;
+    color: #ffffff !important;
+}
+
+.ghibli-images figure,
+.api-section p,
+.api-section em {
+    color: #d1d1d1 !important;
+}
+
+.theme-btn {
+    background-color: rgba(255,255,255,0.1) !important;
+}

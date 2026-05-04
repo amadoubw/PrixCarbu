@@ -1,0 +1,4 @@
+; Copier ce fichier en config.ini et mettre vos propres clés
+whatismyip_key = ""
+ipinfo_token = ""
+ip_test = "8.8.8.8"

@@ -1,0 +1,568 @@
+/* =========================================
+   STYLE GLOBAL (Header, Footer, Body)
+   ========================================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1.5rem 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* Le nouveau menu bien visible sous forme de boutons ! */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    background-color: #ffffff;
+    color: #2c3e50; /* Texte foncé bien lisible */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 2px solid #e0e6ed;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+nav ul li a:hover {
+    background-color: #3498db; /* Bleu vif au survol */
+    color: #ffffff; /* Texte blanc au survol */
+    border-color: #3498db;
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer hr {
+    border-color: #34495e;
+    margin-bottom: 15px;
+}
+
+footer a {
+    color: #3498db !important;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   PARTIE CARBURANTS (Design sur-mesure)
+   ========================================= */
+
+.carbu-h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.carbu-section {
+    background: #ffffff;
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.carbu-section h2 {
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 0.5rem;
+    color: #2980b9;
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.form-carbu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 1rem;
+}
+
+.form-carbu label {
+    font-weight: 600;
+    color: #34495e;
+}
+
+.custom-select {
+    padding: 12px 15px;
+    border: 2px solid #e0e6ed;
+    border-radius: 8px;
+    font-size: 1rem;
+    width: 100%;
+    transition: all 0.3s ease;
+    background-color: #fcfcfc;
+}
+
+.custom-select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.2);
+}
+
+.btn-carbu {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-carbu:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(41, 128, 185, 0.3);
+}
+
+.btn-geo {
+    background-color: #27ae60;
+    width: 80%;
+    max-width: 400px;
+    margin: 0 auto;
+    display: block;
+}
+
+.btn-geo:hover { background-color: #219a52; box-shadow: 0 4px 10px rgba(39, 174, 96, 0.3); }
+.btn-dep { background-color: #f39c12; }
+.btn-dep:hover { background-color: #d68910; box-shadow: 0 4px 10px rgba(243, 156, 18, 0.3); }
+
+.derniere-ville {
+    background: #ebf5fb;
+    border-left: 6px solid #3498db;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    border-radius: 0 8px 8px 0;
+}
+
+.derniere-ville p { margin: 10px 0; color: #2c3e50; font-size: 1.1rem; }
+
+.map { text-align: center; margin: 2rem 0; }
+.map img { max-width: 100%; height: auto; border-radius: 10px; border: 1px solid #eee; }
+
+.carbu-tab {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 1.5rem;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e0e6ed;
+}
+
+.carbu-tab th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 18px 15px;
+    text-align: center;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+}
+
+.carbu-tab th:first-child { text-align: left; }
+.carbu-tab td { padding: 15px; text-align: center; border-bottom: 1px solid #f0f3f5; vertical-align: middle; }
+.carbu-tab tr:last-child td { border-bottom: none; }
+.carbu-tab tr:hover { background-color: #f9fbfd; }
+
+.station-info { text-align: left; }
+.station-name { color: #3498db; font-size: 1.15rem; font-weight: bold; display: block; margin-bottom: 5px; }
+.station-address { color: #7f8c8d; font-size: 0.9rem; display: block; }
+.station-date { color: #95a5a6; font-size: 0.8rem; font-style: italic; margin-top: 3px; display: block; }
+
+.price-val { font-size: 1.25rem; }
+.price-green { color: #27ae60; font-weight: bold; font-size: 1.3rem;}
+.price-empty { color: #bdc3c7; font-weight: normal; }
+
+/* =========================================
+   STYLES SPÉCIFIQUES - PAGE D'ACCUEIL
+========================================= */
+.accueil-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.accueil-container h2 {
+    color: #2980b9;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+    margin-top: 40px;
+    font-size: 1.6rem;
+}
+.accueil-container p, .accueil-container li {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #34495e;
+}
+.accueil-container ul {
+    margin-bottom: 20px;
+}
+.intro-text {
+    text-align: justify;
+    margin-bottom: 30px;
+    padding: 0 15px;
+}
+.btn-comparateur {
+    display: block;
+    width: max-content;
+    margin: 40px auto;
+    background-color: #27ae60;
+    color: white !important;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+}
+.btn-comparateur:hover {
+    background-color: #219a52;
+}
+.info-box {
+    background-color: #fff3cd;
+    border-left: 5px solid #ffc107;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 0 5px 5px 0;
+}
+.secondary-links {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    border-top: 2px solid #ecf0f1;
+    padding-top: 30px;
+}
+.btn-secondary {
+    background-color: #f8f9fa;
+    color: #2c3e50 !important;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 1px solid #dcdde1;
+}
+.btn-secondary:hover {
+    background-color: #eaf2f8;
+    border-color: #3498db;
+    color: #2980b9 !important;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   STYLES SPÉCIFIQUES - PAGE STATISTIQUES
+========================================= */
+.stats-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+.stats-container h2 {
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 0.5rem;
+    color: #2980b9;
+    margin-top: 0;
+    font-size: 1.8rem;
+    text-align: center;
+}
+.stats-summary {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #7f8c8d;
+}
+.histogram {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.bar-row {
+    display: flex;
+    align-items: center;
+}
+.bar-label {
+    width: 30%;
+    text-align: right;
+    padding-right: 15px;
+    font-weight: bold;
+    color: #2c3e50;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.bar-track {
+    width: 70%;
+    background-color: #ecf0f1;
+    border-radius: 6px;
+    height: 35px;
+    overflow: hidden;
+    position: relative;
+}
+.bar-fill {
+    height: 100%;
+    background-color: #3498db;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    color: white;
+    font-weight: bold;
+    transition: width 1s ease-in-out;
+    background: linear-gradient(90deg, #2980b9 0%, #3498db 100%);
+}
+.bar-fill:hover {
+    filter: brightness(1.1);
+}
+
+/* =========================================
+   STYLES SPÉCIFIQUES - PAGE TECH
+========================================= */
+.tech-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.api-section {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.api-section h2 {
+    color: #2c3e50;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+.ghibli-card {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+.ghibli-images {
+    flex: 0 0 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.ghibli-images figure {
+    margin: 0;
+    text-align: center;
+    font-style: italic;
+    color: #7f8c8d;
+}
+.ghibli-images img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.ghibli-info {
+    flex: 1;
+    min-width: 300px;
+}
+.ghibli-info p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+.geo-box {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #27ae60;
+    font-size: 1.1rem;
+}
+.geo-box ul {
+    list-style-type: none;
+    padding: 0;
+}
+.geo-box li {
+    margin-bottom: 10px;
+}
+/* =========================================
+   STYLES SPÉCIFIQUES - SITEMAP
+========================================= */
+.sitemap-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.sitemap-container h1 {
+    color: #2c3e50;
+    text-align: center;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.sitemap-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.sitemap-list li {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-left: 5px solid #3498db;
+    border-radius: 0 6px 6px 0;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.sitemap-list li:hover {
+    transform: translateX(8px);
+    background-color: #eaf2f8;
+}
+
+.sitemap-list a {
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #2980b9;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.sitemap-list a:hover {
+    color: #1a5276;
+}
+
+.sitemap-desc {
+    color: #7f8c8d;
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.5;
+}
+/* =========================================
+   STYLES SPÉCIFIQUES - HEADER
+========================================= */
+.theme-switch {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+}
+.theme-btn {
+    font-size: 1.5rem;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.2);
+    transition: transform 0.3s;
+}
+.theme-btn:hover {
+    transform: scale(1.2);
+}
+header { position: relative; }
+
+/* =========================================
+   STYLES SPÉCIFIQUES - FOOTER
+========================================= */
+.site-footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    border-top: 4px solid #3498db;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+}
+
+.site-footer p {
+    margin: 8px 0;
+    font-size: 1rem;
+}
+
+.footer-authors {
+    font-weight: bold;
+    color: #f39c12;
+    font-size: 1.1rem;
+}
+
+.footer-nav {
+    margin: 20px 0;
+}
+
+.footer-nav a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 0.95rem;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #3498db;
+    text-decoration: underline;
+}
+
+.visitor-counter {
+    background-color: #1a252f;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    margin-top: 15px;
+    border: 1px solid #34495e;
+}
+
+.visitor-counter strong {
+    color: #2ecc71;
+    font-size: 1.1rem;
+    margin-left: 5px;
+}
